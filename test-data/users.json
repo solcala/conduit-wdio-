@@ -1,0 +1,7 @@
+{
+    "defaultPassword": "Test1234!",
+    "invalidLogin": {
+        "email": "not-a-valid-user@test.com",
+        "password": "wrong-password"
+    }
+}

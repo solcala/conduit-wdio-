@@ -1,0 +1,49 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug WebdriverIO Cucumber",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/node_modules/@wdio/cli/bin/wdio.js",
+            "args": [
+                "run",
+                "wdio.conf.ts"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen",
+            "autoAttachChildProcesses": true,
+            "skipFiles": [
+                "<node_internals>/**",
+                "${workspaceFolder}/node_modules/**"
+            ],
+            "resolveSourceMapLocations": [
+                "${workspaceFolder}/**",
+                "!**/node_modules/**"
+            ]
+        },
+        {
+            "name": "Debug WebdriverIO Cucumber (Headless)",
+            "type": "node",
+            "request": "launch",
+            "program": "${workspaceFolder}/node_modules/@wdio/cli/bin/wdio.js",
+            "args": [
+                "run",
+                "wdio.headless.conf.ts"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen",
+            "autoAttachChildProcesses": true,
+            "skipFiles": [
+                "<node_internals>/**",
+                "${workspaceFolder}/node_modules/**"
+            ],
+            "resolveSourceMapLocations": [
+                "${workspaceFolder}/**",
+                "!**/node_modules/**"
+            ]
+        }
+    ]
+}
